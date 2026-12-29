@@ -1,0 +1,6 @@
+fastapi[standard]
+SQLAlchemy>=2.0
+PyMySQL
+cryptography
+bcrypt
+PyJWT>=2.8
