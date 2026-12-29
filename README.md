@@ -4,7 +4,7 @@
     # isi JWT_SECRET di .env, contoh: openssl rand -hex 32
     docker compose up -d --build
 
-API: http://localhost:8080/api — dokumentasi interaktif: http://localhost:8080/docs
+API: http://localhost:8081/api — dokumentasi interaktif: http://localhost:8081/docs
 
 Tes: `pip install -r requirements.txt pytest && pytest`
 
