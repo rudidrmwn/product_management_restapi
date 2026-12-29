@@ -6,7 +6,7 @@
 
 API: http://localhost:8081/api — dokumentasi interaktif: http://localhost:8081/docs
 
-Tes: `pip install -r requirements.txt pytest && pytest`
+Tes: `pip install -r requirements.txt pytest && python -m pytest`
 
 Cache dan rate limit disimpan di memori, jadi jalankan 1 worker saja (gunakan Redis jika lebih).
 
