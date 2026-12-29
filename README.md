@@ -9,3 +9,7 @@ API: http://localhost:8081/api — dokumentasi interaktif: http://localhost:8081
 Tes: `pip install -r requirements.txt pytest && pytest`
 
 Cache dan rate limit disimpan di memori, jadi jalankan 1 worker saja (gunakan Redis jika lebih).
+
+## Tampilan Swagger UI
+
+![Daftar endpoint Auth dan Products di Swagger UI](docs/swagger.png)
